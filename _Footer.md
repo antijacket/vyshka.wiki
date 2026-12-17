@@ -1,0 +1,1 @@
+Vyshka is free and made by one person. Questions: [Discussions](https://github.com/antijacket/vyshka/discussions) · Bugs: [Issues](https://github.com/antijacket/vyshka/issues/new/choose) · Say thanks: [Ko-fi](https://ko-fi.com/antijacket)
