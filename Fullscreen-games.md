@@ -13,7 +13,7 @@ What this installs: a small helper, `VyshkaTop.exe`, in `C:\Program Files\Vyshka
 Good to know:
 - The DayZ map and cheat sheet are ordinary windows. In Fullscreen the game minimizes while they are open, and returns when you close them.
 - To undo it, press **Remove the helper** in the same card: the helper and the certificate are both removed.
-- If you uninstall Vyshka, remove the helper first (see [[Uninstalling]]).
+- Uninstalling Vyshka removes the helper too (see [[Uninstalling]]).
 
 ## Option 2: Or a borderless window
 
